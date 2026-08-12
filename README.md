@@ -131,18 +131,20 @@ Software Engineering
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
+
+> Stats below reflect public GitHub activity. Private repository activity is not included by the public stats services.
 
 <p align="left">
-  <img src="https://github-readme-stats.shion.dev/api?username=arhamrehan841-commits&theme=dark&hide_border=true&include_all_commits=true&count_private=false" />
+  <img src="https://github-readme-stats.vercel.app/api?username=arhamrehan841-commits&show_icons=true&theme=transparent&hide_border=true&commits_year=2026&custom_title=2026%20GitHub%20Stats" />
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=arhamrehan841-commits&theme=dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arhamrehan841-commits&theme=transparent&hide_border=true&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=arhamrehan841-commits&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" />
+  <img src="https://streak-stats.demolab.com/?user=arhamrehan841-commits&theme=transparent&hide_border=true" />
 </p>
 
 ---
